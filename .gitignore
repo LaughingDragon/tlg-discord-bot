@@ -1,0 +1,13 @@
+# Secrets and local configuration (copy the .example files)
+.env
+.env.*
+!.env.example
+config.json
+
+# Runtime state and logs
+data/
+logs/
+*.log
+
+# Dependencies
+node_modules/

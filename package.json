@@ -1,0 +1,27 @@
+{
+  "name": "tlg-discord-bot",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Scribbles: a Discord bot that carries out jobs for a companion web API and forwards member slash commands to it (outbound connections only).",
+  "author": "Liam P. Ward",
+  "license": "GPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LaughingDragon/tlg-discord-bot.git"
+  },
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@discordjs/voice": "0.19.2",
+    "discord.js": "^14.27.0",
+    "ffmpeg-static": "5.3.0",
+    "music-metadata": "12.3.0",
+    "opusscript": "0.0.8"
+  }
+}

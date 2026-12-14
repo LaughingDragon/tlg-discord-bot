@@ -1,0 +1,28 @@
+{
+  "community_name": "Example Dice Club",
+  "roles": {
+    "member": "Member",
+    "game_master": "Game Master",
+    "moderators": "Moderators",
+    "dice_bot": "Dice Roller",
+    "bot": "Scribbles"
+  },
+  "channels": {
+    "announcements": "news",
+    "lfg": "looking-for-group",
+    "staff": "staff-alerts",
+    "welcome": "lobby"
+  },
+  "game_table": {
+    "channels": [
+      { "name": "in-character", "type": "text" },
+      { "name": "table-talk", "type": "text" },
+      { "name": "notes", "type": "text" },
+      { "name": "Voice", "type": "voice" }
+    ],
+    "ic_channel": "in-character",
+    "dice_channel": "table-talk",
+    "dice_rulesets": ["example-ruleset"]
+  },
+  "retro_voice_channel": "Retro Voice"
+}
